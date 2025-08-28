@@ -1,0 +1,9 @@
+node_modules/
+migrations/
+*.min.js
+coverage/
+dist/
+build/
+.env
+.env.local
+.env.*.local
